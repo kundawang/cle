@@ -8,6 +8,7 @@ API Documentation
    Backend Interface <backend>
    Backends <backends/index>
    Relocations <relocations>
+   Relocation Graph Snapshots <relocation_graph>
    Thread Local Storage <tls>
    Errors <errors>
    Utilities <utils>

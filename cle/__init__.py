@@ -84,6 +84,13 @@ from .gdb import GDB_SEARCH_PATH, convert_info_proc_maps, convert_info_sharedlib
 from .loader import Loader
 from .memory import Clemory, ClemoryBase, ClemoryReadOnlyView, ClemoryTranslator, ClemoryView
 from .patched_stream import PatchedStream
+from .relocation_graph import (
+    RelocationEdge,
+    RelocationGraphBuilder,
+    RelocationGraphCancelled,
+    RelocationGraphSnapshot,
+    RelocationVerificationError,
+)
 
 __all__ = [
     "ALL_BACKENDS",
@@ -160,4 +167,9 @@ __all__ = [
     "SymbolSubType",
     "TE",
     "UefiFirmware",
+    "RelocationEdge",
+    "RelocationGraphSnapshot",
+    "RelocationGraphBuilder",
+    "RelocationGraphCancelled",
+    "RelocationVerificationError",
 ]

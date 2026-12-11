@@ -23,3 +23,6 @@ Pipfile
 Pipfile.lock
 
 docs/_build
+
+# local virtual environment
+.venv/
